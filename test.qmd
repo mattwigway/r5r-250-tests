@@ -1,0 +1,191 @@
+```{r}
+library(r5r)
+library(sf)
+library(tidyverse)
+library(ggspatial)
+```
+
+```{r}
+base = build_network("base", overwrite = T)
+```
+
+```{r}
+link = build_network("link", overwrite = T)
+```
+
+```{r}
+points = read_sf("~/ped-transit-data/data/hexbins.gpkg") |> st_centroid()
+```
+
+```{r}
+base_ttm = travel_time_matrix(
+    r5r_network = base,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 120L,
+    departure_datetime = as.POSIXct("2025-07-17 07:00:00")
+)
+
+link_ttm = travel_time_matrix(
+    r5r_network = link,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 120L,
+    departure_datetime = as.POSIXct("2025-07-17 07:00:00"),
+    verbose = TRUE
+)
+```
+
+Confirm it still happens
+
+```{r}
+base_ttm
+```
+
+```{r}
+link_ttm
+```
+
+OK so it does reproduce on latest r5r.
+
+```{r}
+base_time = as.POSIXct("2025-07-17 07:00:00")
+
+for (minute in 0:119) {
+    time = base_time + minutes(minute)
+
+base_itin = detailed_itineraries(
+    r5r_network = base,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 1L,
+    departure_datetime = time
+)
+
+link_itin = detailed_itineraries(
+    r5r_network = link,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 1L,
+    departure_datetime = time,
+    verbose = FALSE
+)
+
+all_itin = rbind(
+    link_itin |> mutate(net = "Link"),
+    base_itin |> mutate(net = "Base")
+) |> filter(from_id == "8a2a8ba45447fff")
+
+if (length(unique((all_itin$total_duration))) != 1) {
+    print(sprintf("Difference at %d", minute))
+    break
+}
+}
+
+# ggplot() +
+#     annotation_map_tile(alpha = 0.5) +
+#     layer_spatial(all_itin |> filter(from_id == "8a2a8ba45447fff"), aes(color = net, linetype = mode)) +
+#     theme_void()
+```
+
+It does not reproduce when paths are requested.
+
+Try running each minute individually with the travel time matrix:
+
+```{r}
+base_time = as.POSIXct("2025-07-17 07:00:00")
+
+for (minute in 0:119) {
+    time = base_time + minutes(minute)
+
+bttm = travel_time_matrix(
+    r5r_network = base,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 1L,
+    departure_datetime = time
+)
+lttm = travel_time_matrix(
+    r5r_network = link,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 1L,
+    departure_datetime = time,
+    verbose = FALSE
+)
+
+j = bttm |> left_join(lttm, join_by(from_id, to_id))
+
+if (any(j$travel_time_p50.x != j$travel_time_p50.y)) {
+    print(sprintf("Difference at %d", minute))
+}
+}
+
+# ggplot() +
+#     annotation_map_tile(alpha = 0.5) +
+#     layer_spatial(all_itin |> filter(from_id == "8a2a8ba45447fff"), aes(color = net, linetype = mode)) +
+#     theme_void()
+```
+
+So the problem stems from 7:09 - 7:19. At 7:17 is is especially extreme, a 7 minute difference.
+
+```{r}
+base_ttm = travel_time_matrix(
+    r5r_network = base,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 1L,
+    departure_datetime = as.POSIXct("2025-07-17 07:15:00")
+)
+
+link_ttm = travel_time_matrix(
+    r5r_network = link,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 1L,
+    departure_datetime = as.POSIXct("2025-07-17 07:15:00"),
+    verbose = TRUE
+)
+```
+
+```{r}
+base_itin = detailed_itineraries(
+    r5r_network = base,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 1L,
+    departure_datetime = as.POSIXct("2025-07-17 07:17:00"),
+    verbose = TRUE
+)
+
+link_itin = detailed_itineraries(
+    r5r_network = link,
+    origins = points |> filter(id %in% c("8a2a8ba45447fff", "8a2a8ba45617fff", "8a2a8ba406c7fff", "8a2a8ba406dffff")),
+    destinations = (points |> filter(id == "8a2a8ba406affff")),
+    mode = "TRANSIT",
+    time_window = 1L,
+    departure_datetime = as.POSIXct("2025-07-17 07:17:00"),
+    verbose = TRUE
+)
+
+all_itin = rbind(
+    link_itin |> mutate(net = "Link"),
+    base_itin |> mutate(net = "Base")
+) |> filter(from_id == "8a2a8ba45617fff")
+
+ggplot() +
+    annotation_map_tile(alpha = 0.5) +
+    layer_spatial(all_itin, aes(color = net, linetype = mode)) +
+    theme_void()
+```
+
+So it is something specific to travel time matrix, not even to FastRaptorWorker (because in r5 2.5 detailed_itineraries uses FastRaptorWorker). detailed_itineraries finds the 52 minute path in both networks.

@@ -1,0 +1,806 @@
+14:31:20.369 [INFO ] com.conveyal.osmlib.OSM - OSM will be stored in file /home/mwbc/ped-transit-data/networks/baseline/triangle-base.osm.pbf.mapdb.
+14:31:20.644 [INFO ] com.conveyal.osmlib.OSM - No OSM tables exist yet, they will be created.
+14:31:20.650 [INFO ] com.conveyal.osmlib.OSM - Reading OSM from file '/home/mwbc/ped-transit-data/networks/baseline/triangle-base.osm.pbf'.
+14:31:20.683 [INFO ] com.conveyal.osmlib.PBFInput - PBF file has no replication timestamp.
+14:31:20.699 [INFO ] com.conveyal.osmlib.PBFInput - node 1
+14:31:28.254 [INFO ] com.conveyal.osmlib.PBFInput - way 1
+14:31:28.840 [INFO ] com.conveyal.osmlib.PBFInput - Done parsing PBF.
+14:31:28.840 [INFO ] com.conveyal.osmlib.PBFInput - Read 1853270 nodes, 295262 ways, 0 relations.
+14:31:29.119 [INFO ] com.conveyal.r5.streets.StreetLayer - Making street edges from OSM ways...
+14:31:29.134 [INFO ] com.conveyal.r5.streets.StreetLayer - Continuing to load but ignoring generalized costs following exception: java.lang.RuntimeException: All ways are expected to have generalized cost tags. Missing: slope_1:forward
+14:31:32.565 [INFO ] com.conveyal.r5.streets.StreetLayer - This street layer does not contain per-edge traversal and turn times.
+14:31:32.573 [INFO ] com.conveyal.r5.streets.StreetLayer - Surrogate LTS:
+  1: 824480 edges
+  2: 650 edges
+  3: 1331 edges
+  4: 4631 edges
+  Unknown: 379672 edges
+14:31:32.677 [INFO ] com.conveyal.r5.streets.StreetLayer - Done making street edges.
+14:31:32.678 [INFO ] com.conveyal.r5.streets.StreetLayer - Made 499468 vertices and 1210764 edges.
+14:31:32.678 [INFO ] com.conveyal.r5.streets.StreetLayer - Found 0 P+R node candidates
+14:31:32.678 [INFO ] com.conveyal.r5.streets.StreetLayer - Building edge lists from edges...
+14:31:32.718 [INFO ] com.conveyal.r5.streets.StreetLayer - Done building edge lists.
+14:31:32.814 [INFO ] com.conveyal.r5.streets.TarjanIslandPruner - Removing islands for mode CAR
+14:31:33.083 [INFO ] com.conveyal.r5.streets.TarjanIslandPruner - Found 212456 strong components for mode CAR using Tarjan's algorithm in 0.268sec
+14:31:33.089 [INFO ] com.conveyal.r5.streets.TarjanIslandPruner - Removed 0 strong component (islands) with fewer than 0 vertices for mode CAR in 0.006sec. 0 vertices removed.
+14:31:33.089 [INFO ] com.conveyal.r5.streets.TarjanIslandPruner - Removing islands for mode WALK
+14:31:33.276 [INFO ] com.conveyal.r5.streets.TarjanIslandPruner - Found 15714 strong components for mode WALK using Tarjan's algorithm in 0.187sec
+14:31:33.278 [INFO ] com.conveyal.r5.streets.TarjanIslandPruner - Removed 0 strong component (islands) with fewer than 0 vertices for mode WALK in 0.001sec. 0 vertices removed.
+14:31:33.278 [INFO ] com.conveyal.r5.streets.TarjanIslandPruner - Removing islands for mode BICYCLE
+14:31:33.452 [INFO ] com.conveyal.r5.streets.TarjanIslandPruner - Found 15710 strong components for mode BICYCLE using Tarjan's algorithm in 0.174sec
+14:31:33.452 [INFO ] com.conveyal.r5.streets.TarjanIslandPruner - Removed 0 strong component (islands) with fewer than 0 vertices for mode BICYCLE in 0.0sec. 0 vertices removed.
+14:31:33.452 [INFO ] com.conveyal.r5.streets.StreetLayer - Indexing streets...
+14:31:33.717 [INFO ] com.conveyal.r5.streets.StreetLayer - Done indexing streets.
+14:31:33.723 [INFO ] com.conveyal.r5.streets.StreetLayer - Made 0 P+R vertices
+14:31:33.724 [INFO ] com.conveyal.r5.streets.StreetLayer - Created 0 turn restrictions
+14:31:33.982 [INFO ] com.conveyal.r5.streets.StreetLayer - Indexing streets...
+14:31:34.254 [INFO ] com.conveyal.r5.streets.StreetLayer - Done indexing streets.
+14:31:34.533 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table feed_info from feed_info.txt
+14:31:34.539 [INFO ] com.conveyal.gtfs.GTFSFeed - No feedId supplied and feed does not declare one. Using file name gotriangle.
+14:31:34.540 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table agency from agency.txt
+14:31:34.540 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table calendar from calendar.txt
+14:31:34.541 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table calendar_dates from calendar_dates.txt
+14:31:34.543 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table fare_attributes was missing but it is not required.
+14:31:34.543 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table fare_rules was missing but it is not required.
+14:31:34.543 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table routes from routes.txt
+14:31:34.544 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table shapes from shapes.txt
+14:31:34.620 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stops from stops.txt
+14:31:34.625 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table transfers was missing but it is not required.
+14:31:34.627 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table trips from trips.txt
+14:31:34.636 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table frequencies was missing but it is not required.
+14:31:34.636 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stop_times from stop_times.txt
+14:31:34.777 [INFO ] com.conveyal.gtfs.GTFSFeed - Generating unique names for patterns
+14:31:34.787 [INFO ] com.conveyal.gtfs.GTFSFeed - Total patterns: 51
+14:31:34.787 [INFO ] com.conveyal.gtfs.GTFSFeed - Detected 0 errors in feed.
+14:31:35.005 [INFO ] com.conveyal.r5.transit.TransitLayer - Creating trip patterns and schedules.
+14:31:35.098 [INFO ] com.conveyal.r5.transit.TransitLayer - Done creating 1091 trips on 51 patterns.
+14:31:35.099 [INFO ] com.conveyal.r5.transit.TransitLayer - 275 zero-duration hops found.
+14:31:35.099 [INFO ] com.conveyal.r5.transit.TransitLayer - Chaining trips together according to blocks to model interlining...
+14:31:35.101 [INFO ] com.conveyal.r5.transit.TransitLayer - Done chaining trips together according to blocks.
+14:31:35.101 [INFO ] com.conveyal.r5.transit.TransitLayer - Sorting trips on each pattern
+14:31:35.102 [INFO ] com.conveyal.r5.transit.TransitLayer - done sorting
+14:31:35.102 [INFO ] com.conveyal.r5.transit.TransitLayer - Finding the approximate center of the transport network...
+14:31:35.102 [INFO ] com.conveyal.r5.transit.TransitLayer - TransportNetwork time zone set to America/New_York from agency 'GoTriangle' and agency_timezone:America/New_York
+14:31:35.330 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table feed_info from feed_info.txt
+14:31:35.331 [INFO ] com.conveyal.gtfs.GTFSFeed - Feed ID is 'chapel-hill-transit-nc-us'.
+14:31:35.331 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table agency from agency.txt
+14:31:35.331 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table calendar from calendar.txt
+14:31:35.332 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table calendar_dates from calendar_dates.txt
+14:31:35.332 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table fare_attributes from fare_attributes.txt
+14:31:35.334 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table fare_rules from fare_rules.txt
+14:31:35.335 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table routes from routes.txt
+14:31:35.335 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table shapes from shapes.txt
+14:31:35.367 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stops from stops.txt
+14:31:35.369 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table transfers from transfers.txt
+14:31:35.370 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table trips from trips.txt
+14:31:35.373 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table frequencies from frequencies.txt
+14:31:35.373 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stop_times from stop_times.txt
+14:31:35.460 [INFO ] com.conveyal.gtfs.GTFSFeed - Generating unique names for patterns
+14:31:35.463 [INFO ] com.conveyal.gtfs.GTFSFeed - Total patterns: 51
+14:31:35.463 [INFO ] com.conveyal.gtfs.GTFSFeed - Detected 1 errors in feed.
+14:31:35.560 [INFO ] com.conveyal.r5.transit.TransitLayer - Creating trip patterns and schedules.
+14:31:35.669 [INFO ] com.conveyal.r5.transit.TransitLayer - Done creating 1529 trips on 51 patterns.
+14:31:35.669 [INFO ] com.conveyal.r5.transit.TransitLayer - 1459 zero-duration hops found.
+14:31:35.669 [INFO ] com.conveyal.r5.transit.TransitLayer - Chaining trips together according to blocks to model interlining...
+14:31:35.670 [INFO ] com.conveyal.r5.transit.TransitLayer - Done chaining trips together according to blocks.
+14:31:35.670 [INFO ] com.conveyal.r5.transit.TransitLayer - Sorting trips on each pattern
+14:31:35.671 [INFO ] com.conveyal.r5.transit.TransitLayer - done sorting
+14:31:35.671 [INFO ] com.conveyal.r5.transit.TransitLayer - Finding the approximate center of the transport network...
+14:31:35.898 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table feed_info was missing but it is not required.
+14:31:35.898 [INFO ] com.conveyal.gtfs.GTFSFeed - No feedId supplied and feed does not declare one. Using file name gocary.
+14:31:35.898 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table agency from agency.txt
+14:31:35.899 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table calendar was missing but it is not required.
+14:31:35.899 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table calendar_dates from calendar_dates.txt
+14:31:35.901 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table fare_attributes was missing but it is not required.
+14:31:35.901 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table fare_rules was missing but it is not required.
+14:31:35.901 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table routes from routes.txt
+14:31:35.901 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table shapes from shapes.txt
+14:31:35.908 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stops from stops.txt
+14:31:35.910 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table transfers was missing but it is not required.
+14:31:35.910 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table trips from trips.txt
+14:31:35.915 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table frequencies was missing but it is not required.
+14:31:35.915 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stop_times from stop_times.txt
+14:31:36.004 [INFO ] com.conveyal.gtfs.GTFSFeed - Generating unique names for patterns
+14:31:36.005 [INFO ] com.conveyal.gtfs.GTFSFeed - Total patterns: 18
+14:31:36.005 [INFO ] com.conveyal.gtfs.GTFSFeed - Detected 0 errors in feed.
+14:31:36.077 [INFO ] com.conveyal.r5.transit.TransitLayer - Creating trip patterns and schedules.
+14:31:36.114 [INFO ] com.conveyal.r5.transit.TransitLayer - Done creating 1511 trips on 18 patterns.
+14:31:36.114 [INFO ] com.conveyal.r5.transit.TransitLayer - 0 zero-duration hops found.
+14:31:36.114 [INFO ] com.conveyal.r5.transit.TransitLayer - Chaining trips together according to blocks to model interlining...
+14:31:36.114 [INFO ] com.conveyal.r5.transit.TransitLayer - Done chaining trips together according to blocks.
+14:31:36.115 [INFO ] com.conveyal.r5.transit.TransitLayer - Sorting trips on each pattern
+14:31:36.115 [INFO ] com.conveyal.r5.transit.TransitLayer - done sorting
+14:31:36.115 [INFO ] com.conveyal.r5.transit.TransitLayer - Finding the approximate center of the transport network...
+14:31:36.339 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table feed_info from feed_info.txt
+14:31:36.339 [INFO ] com.conveyal.gtfs.GTFSFeed - No feedId supplied and feed does not declare one. Using file name goraleigh.
+14:31:36.339 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table agency from agency.txt
+14:31:36.339 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table calendar from calendar.txt
+14:31:36.339 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table calendar_dates from calendar_dates.txt
+14:31:36.340 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table fare_attributes from fare_attributes.txt
+14:31:36.340 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table fare_rules from fare_rules.txt
+14:31:36.340 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table routes from routes.txt
+14:31:36.340 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table shapes from shapes.txt
+14:31:36.438 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stops from stops.txt
+14:31:36.441 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table transfers from transfers.txt
+14:31:36.441 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table trips from trips.txt
+14:31:36.458 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table frequencies from frequencies.txt
+14:31:36.458 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stop_times from stop_times.txt
+14:31:37.068 [INFO ] com.conveyal.gtfs.GTFSFeed - Generating unique names for patterns
+14:31:37.077 [INFO ] com.conveyal.gtfs.GTFSFeed - Total patterns: 93
+14:31:37.077 [INFO ] com.conveyal.gtfs.GTFSFeed - Detected 4 errors in feed.
+14:31:37.323 [INFO ] com.conveyal.r5.transit.TransitLayer - Creating trip patterns and schedules.
+14:31:37.596 [INFO ] com.conveyal.r5.transit.TransitLayer - Done creating 11536 trips on 93 patterns.
+14:31:37.597 [INFO ] com.conveyal.r5.transit.TransitLayer - 0 zero-duration hops found.
+14:31:37.597 [INFO ] com.conveyal.r5.transit.TransitLayer - Chaining trips together according to blocks to model interlining...
+14:31:37.602 [INFO ] com.conveyal.r5.transit.TransitLayer - Done chaining trips together according to blocks.
+14:31:37.602 [INFO ] com.conveyal.r5.transit.TransitLayer - Sorting trips on each pattern
+14:31:37.605 [INFO ] com.conveyal.r5.transit.TransitLayer - done sorting
+14:31:37.605 [INFO ] com.conveyal.r5.transit.TransitLayer - Finding the approximate center of the transport network...
+14:31:37.739 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table feed_info from feed_info.txt
+14:31:37.739 [INFO ] com.conveyal.gtfs.GTFSFeed - No feedId supplied and feed does not declare one. Using file name godurham.
+14:31:37.739 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table agency from agency.txt
+14:31:37.739 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Table calendar was missing but it is not required.
+14:31:37.740 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table calendar_dates from calendar_dates.txt
+14:31:37.741 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table fare_attributes from fare_attributes.txt
+14:31:37.742 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table fare_rules from fare_rules.txt
+14:31:37.742 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table routes from routes.txt
+14:31:37.743 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table shapes from shapes.txt
+14:31:37.793 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stops from stops.txt
+14:31:37.796 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table transfers from transfers.txt
+14:31:37.796 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table trips from trips.txt
+14:31:37.802 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table frequencies from frequencies.txt
+14:31:37.803 [INFO ] com.conveyal.gtfs.model.Entity$Loader - Loading GTFS table stop_times from stop_times.txt
+14:31:38.010 [INFO ] com.conveyal.gtfs.GTFSFeed - Generating unique names for patterns
+14:31:38.015 [INFO ] com.conveyal.gtfs.GTFSFeed - Total patterns: 68
+14:31:38.015 [INFO ] com.conveyal.gtfs.GTFSFeed - Detected 4 errors in feed.
+14:31:38.164 [INFO ] com.conveyal.r5.transit.TransitLayer - Creating trip patterns and schedules.
+14:31:38.254 [INFO ] com.conveyal.r5.transit.TransitLayer - Done creating 2878 trips on 68 patterns.
+14:31:38.255 [INFO ] com.conveyal.r5.transit.TransitLayer - 0 zero-duration hops found.
+14:31:38.255 [INFO ] com.conveyal.r5.transit.TransitLayer - Chaining trips together according to blocks to model interlining...
+14:31:38.256 [INFO ] com.conveyal.r5.transit.TransitLayer - Done chaining trips together according to blocks.
+14:31:38.256 [INFO ] com.conveyal.r5.transit.TransitLayer - Sorting trips on each pattern
+14:31:38.256 [INFO ] com.conveyal.r5.transit.TransitLayer - done sorting
+14:31:38.256 [INFO ] com.conveyal.r5.transit.TransitLayer - Finding the approximate center of the transport network...
+14:31:38.256 [INFO ] com.conveyal.r5.transit.GtfsTransferLoader - Total GTFS transfers processed from all feeds: 0
+14:31:38.256 [INFO ] com.conveyal.r5.transit.GtfsTransferLoader - Number with unsupported specificity values: 0
+14:31:38.256 [INFO ] com.conveyal.r5.transit.GtfsTransferLoader - Number with unsupported transfer types: 0
+14:31:38.256 [INFO ] com.conveyal.r5.transit.GtfsTransferLoader - Number missing stop information: 0
+14:31:38.257 [INFO ] com.conveyal.r5.transit.GtfsTransferLoader - Net number of GTFS transfers actually loaded: 0
+14:31:38.257 [INFO ] com.conveyal.r5.streets.StreetLayer - Linking stops to streets within 20.0 meters
+14:31:38.805 [INFO ] com.conveyal.r5.streets.StreetLayer - Building edge lists from edges...
+14:31:38.835 [INFO ] com.conveyal.r5.streets.StreetLayer - Done building edge lists.
+14:31:38.835 [INFO ] com.conveyal.r5.streets.StreetLayer - Building edge lists from edges...
+14:31:38.861 [INFO ] com.conveyal.r5.streets.StreetLayer - Done building edge lists.
+14:31:38.861 [INFO ] com.conveyal.r5.streets.StreetLayer - Indexing streets...
+14:31:39.073 [INFO ] com.conveyal.r5.streets.StreetLayer - Done indexing streets.
+14:31:39.074 [INFO ] com.conveyal.r5.transit.TransitLayer - Rebuilding transient indices.
+14:31:39.077 [INFO ] com.conveyal.r5.transit.TransitLayer - Done rebuilding transient indices.
+14:31:39.078 [INFO ] com.conveyal.r5.transit.TransferFinder - Finding transfers through the street network from 3453 new transit stops...
+14:31:39.509 [INFO ] com.conveyal.r5.transit.TransferFinder - Done. Processed OSM street transfers from 3k of 3k new transit stops.
+14:31:39.509 [INFO ] com.conveyal.r5.transit.TransferFinder - 149 of 3k new transit stops are not linked to the street network.
+14:31:39.510 [INFO ] com.conveyal.r5.transit.TransferFinder - Created 15k stop-to-stop transfers via the OSM street network.
+14:31:39.510 [INFO ] com.conveyal.r5.transit.TransferFinder - Finding closest stops to P+R for 0 P+Rs
+14:31:39.512 [INFO ] com.conveyal.r5.transit.TransferFinder - Found 0 unconnected P+Rs and 0 P+Rs without closest stop in 500 m
+14:31:39.512 [INFO ] com.conveyal.r5.transit.TransitLayer - Pre-computing distances from transit stops to street vertices (WALK mode only).
+14:31:39.513 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3075 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.528 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2834 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.528 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2888 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.539 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2107 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.558 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1998 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.558 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2000 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.558 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2001 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.574 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2890 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.576 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3160 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.588 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3166 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.589 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2519 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.591 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 276 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.598 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2841 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.592 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2680 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.601 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2974 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.611 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2902 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.611 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2903 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.614 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1008 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.615 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1010 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.618 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 283 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.627 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1012 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.628 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1013 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.628 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3386 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.628 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3387 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.631 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3391 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.631 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3392 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.633 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3301 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.632 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2907 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.641 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1442 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.640 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2909 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.645 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2875 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.646 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2877 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.647 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2658 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.665 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3348 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.696 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3096 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.698 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3229 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.704 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3234 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.705 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3235 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.715 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3315 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.723 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1165 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.728 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3139 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.744 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3357 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.747 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3100 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.753 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1403 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.756 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 973 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.757 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 974 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.758 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 976 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.763 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 980 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.763 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 982 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.762 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3363 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.764 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3364 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.770 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 313 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.770 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 314 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.771 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 316 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.771 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2597 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.775 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2498 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.776 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3426 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.778 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1579 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.781 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3271 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.797 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1583 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.800 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3002 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.804 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3150 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.806 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3238 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.809 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1419 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.810 [INFO ] com.conveyal.r5.transit.TransitLayer - Computed distances to street vertices from 1k of 3k transit stops.
+14:31:39.810 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1420 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.826 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2564 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.828 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3247 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.835 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2828 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.838 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3284 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.842 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2831 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.847 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2718 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.848 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2719 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.864 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2614 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.871 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2723 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.871 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2798 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.895 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1483 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.891 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3402 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.891 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2802 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.892 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1603 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.896 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2582 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.889 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3012 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.910 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2804 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.914 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1617 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.916 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3123 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.923 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 759 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.927 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2587 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.945 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1970 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.946 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1972 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.947 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3048 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.951 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1974 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.990 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 222 has not been linked to the street network, cannot build a distance table for it.
+14:31:39.992 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 227 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.003 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2953 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.016 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1797 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.018 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 377 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.040 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2556 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.084 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 957 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.098 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2963 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.102 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2454 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.103 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2455 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.124 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2353 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.145 [INFO ] com.conveyal.r5.transit.TransitLayer - Computed distances to street vertices from 2k of 3k transit stops.
+14:31:40.147 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 394 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.150 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3064 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.157 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 401 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.160 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 844 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.171 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1563 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.189 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 848 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.213 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 413 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.219 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 417 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.235 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3023 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.241 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2370 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.252 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 497 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.284 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1618 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.284 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3030 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.327 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3038 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.345 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1521 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.350 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1917 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.359 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 350 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.364 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 3046 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.368 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2477 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.389 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 2401 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.391 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 827 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.392 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1192 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.394 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 323 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.412 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1742 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.413 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1743 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.423 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1747 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.434 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1901 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.435 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1902 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.448 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 331 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.454 [INFO ] com.conveyal.r5.transit.TransitLayer - Computed distances to street vertices from 3k of 3k transit stops.
+14:31:40.460 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1751 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.469 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 162 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.474 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 40 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.476 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1263 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.490 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 484 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.491 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 197 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.499 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1481 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.500 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1482 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.502 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 149 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.503 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 150 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.506 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 6 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.510 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1664 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.511 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 1665 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.547 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 52 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.551 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 17 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.551 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 18 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.551 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 19 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.564 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 121 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.606 [WARN ] com.conveyal.r5.transit.TransitLayer - Stop 132 has not been linked to the street network, cannot build a distance table for it.
+14:31:40.641 [INFO ] com.conveyal.r5.transit.TransitLayer - Done. Computed distances to street vertices from 3k of 3k transit stops.
+14:31:40.642 [INFO ] com.conveyal.r5.transit.TransferFinder - Finding transfers through the street network from 0 new transit stops...
+14:31:40.642 [INFO ] com.conveyal.r5.transit.TransferFinder - Done. Processed OSM street transfers from 0 of {} new transit stops.
+14:31:40.642 [INFO ] com.conveyal.r5.transit.TransferFinder - Appending 0 inverse transfers for scenario application...
+14:31:40.655 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Writing transport network...
+14:31:41.014 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Done writing.
+14:31:41.015 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Reading transport network...
+14:31:41.016 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:31:41.256 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Done reading.
+14:31:41.256 [INFO ] com.conveyal.r5.streets.StreetLayer - Building edge lists from edges...
+14:31:41.283 [INFO ] com.conveyal.r5.streets.StreetLayer - Done building edge lists.
+14:31:41.283 [INFO ] com.conveyal.r5.streets.StreetLayer - Indexing streets...
+14:31:41.506 [INFO ] com.conveyal.r5.streets.StreetLayer - Done indexing streets.
+14:31:41.506 [INFO ] com.conveyal.r5.transit.TransitLayer - Rebuilding transient indices.
+14:31:41.508 [INFO ] com.conveyal.r5.transit.TransitLayer - Done rebuilding transient indices.
+14:31:42.268 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 115299 origins processed.
+14:31:43.990 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1001 out of 115299 origins processed.
+14:31:45.610 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 2001 out of 115299 origins processed.
+14:31:47.374 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 3001 out of 115299 origins processed.
+14:31:49.280 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 4001 out of 115299 origins processed.
+14:31:51.514 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 5001 out of 115299 origins processed.
+14:31:53.453 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 6001 out of 115299 origins processed.
+14:31:55.547 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 7001 out of 115299 origins processed.
+14:31:57.587 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 8001 out of 115299 origins processed.
+14:31:59.176 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 9001 out of 115299 origins processed.
+14:32:00.947 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 10001 out of 115299 origins processed.
+14:32:03.107 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 11001 out of 115299 origins processed.
+14:32:05.594 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 12001 out of 115299 origins processed.
+14:32:08.490 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 13001 out of 115299 origins processed.
+14:32:11.446 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 14001 out of 115299 origins processed.
+14:32:14.005 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 15001 out of 115299 origins processed.
+14:32:16.740 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 16001 out of 115299 origins processed.
+14:32:19.516 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 17001 out of 115299 origins processed.
+14:32:22.164 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 18001 out of 115299 origins processed.
+14:32:24.710 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 19001 out of 115299 origins processed.
+14:32:27.493 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 20001 out of 115299 origins processed.
+14:32:30.217 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 21001 out of 115299 origins processed.
+14:32:32.886 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 22001 out of 115299 origins processed.
+14:32:35.680 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 23001 out of 115299 origins processed.
+14:32:39.772 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 24001 out of 115299 origins processed.
+14:32:43.661 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 25001 out of 115299 origins processed.
+14:32:48.842 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 26001 out of 115299 origins processed.
+14:32:54.980 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 27001 out of 115299 origins processed.
+14:33:01.138 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 28001 out of 115299 origins processed.
+14:33:06.906 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 29001 out of 115299 origins processed.
+14:33:13.524 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 30001 out of 115299 origins processed.
+14:33:20.298 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 31001 out of 115299 origins processed.
+14:33:27.112 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 32001 out of 115299 origins processed.
+14:33:31.466 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 33001 out of 115299 origins processed.
+14:33:35.107 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 34001 out of 115299 origins processed.
+14:33:38.633 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 35001 out of 115299 origins processed.
+14:33:43.438 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 36001 out of 115299 origins processed.
+14:33:47.306 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 37001 out of 115299 origins processed.
+14:33:52.029 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 38001 out of 115299 origins processed.
+14:33:56.548 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 39001 out of 115299 origins processed.
+14:34:02.322 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 40001 out of 115299 origins processed.
+14:34:06.963 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 41001 out of 115299 origins processed.
+14:34:11.077 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 42001 out of 115299 origins processed.
+14:34:15.125 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 43001 out of 115299 origins processed.
+14:34:20.914 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 44001 out of 115299 origins processed.
+14:34:27.323 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 45001 out of 115299 origins processed.
+14:34:33.335 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 46001 out of 115299 origins processed.
+14:34:38.050 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 47001 out of 115299 origins processed.
+14:34:43.636 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 48001 out of 115299 origins processed.
+14:34:47.177 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 49001 out of 115299 origins processed.
+14:34:50.543 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 50001 out of 115299 origins processed.
+14:34:54.522 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 51001 out of 115299 origins processed.
+14:34:58.583 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 52001 out of 115299 origins processed.
+14:35:03.400 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 53001 out of 115299 origins processed.
+14:35:07.526 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 54001 out of 115299 origins processed.
+14:35:12.023 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 55001 out of 115299 origins processed.
+14:35:17.255 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 56001 out of 115299 origins processed.
+14:35:21.024 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 57001 out of 115299 origins processed.
+14:35:25.726 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 58001 out of 115299 origins processed.
+14:35:30.442 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 59001 out of 115299 origins processed.
+14:35:35.452 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 60001 out of 115299 origins processed.
+14:35:40.617 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 61001 out of 115299 origins processed.
+14:35:46.434 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 62001 out of 115299 origins processed.
+14:35:55.241 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 63001 out of 115299 origins processed.
+14:36:04.978 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 64001 out of 115299 origins processed.
+14:36:14.526 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 65001 out of 115299 origins processed.
+14:36:22.423 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 66001 out of 115299 origins processed.
+14:36:29.432 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 67001 out of 115299 origins processed.
+14:36:36.573 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 68001 out of 115299 origins processed.
+14:36:42.283 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 69001 out of 115299 origins processed.
+14:36:49.791 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 70001 out of 115299 origins processed.
+14:36:56.606 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 71001 out of 115299 origins processed.
+14:37:04.086 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 72001 out of 115299 origins processed.
+14:37:10.058 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 73001 out of 115299 origins processed.
+14:37:17.302 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 74001 out of 115299 origins processed.
+14:37:24.710 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 75001 out of 115299 origins processed.
+14:37:29.986 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 76001 out of 115299 origins processed.
+14:37:36.220 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 77001 out of 115299 origins processed.
+14:37:44.089 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 78001 out of 115299 origins processed.
+14:37:50.292 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 79001 out of 115299 origins processed.
+14:37:54.263 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 80001 out of 115299 origins processed.
+14:37:58.934 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 81001 out of 115299 origins processed.
+14:38:02.830 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 82001 out of 115299 origins processed.
+14:38:07.467 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 83001 out of 115299 origins processed.
+14:38:11.215 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 84001 out of 115299 origins processed.
+14:38:16.071 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 85001 out of 115299 origins processed.
+14:38:22.733 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 86001 out of 115299 origins processed.
+14:38:28.222 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 87001 out of 115299 origins processed.
+14:38:34.743 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 88001 out of 115299 origins processed.
+14:38:41.606 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 89001 out of 115299 origins processed.
+14:38:48.155 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 90001 out of 115299 origins processed.
+14:38:53.203 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 91001 out of 115299 origins processed.
+14:38:57.947 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 92001 out of 115299 origins processed.
+14:39:03.472 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 93001 out of 115299 origins processed.
+14:39:09.084 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 94001 out of 115299 origins processed.
+14:39:15.007 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 95001 out of 115299 origins processed.
+14:39:21.026 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 96001 out of 115299 origins processed.
+14:39:28.205 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 97001 out of 115299 origins processed.
+14:39:35.763 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 98001 out of 115299 origins processed.
+14:39:43.155 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 99001 out of 115299 origins processed.
+14:39:49.947 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 100001 out of 115299 origins processed.
+14:39:56.847 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 101001 out of 115299 origins processed.
+14:40:03.812 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 102001 out of 115299 origins processed.
+14:40:11.429 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 103001 out of 115299 origins processed.
+14:40:22.537 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 104001 out of 115299 origins processed.
+14:40:29.346 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 105001 out of 115299 origins processed.
+14:40:39.482 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 106001 out of 115299 origins processed.
+14:40:48.654 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 107001 out of 115299 origins processed.
+14:40:58.796 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 108001 out of 115299 origins processed.
+14:41:09.131 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 109001 out of 115299 origins processed.
+14:41:18.349 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 110001 out of 115299 origins processed.
+14:41:28.939 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 111001 out of 115299 origins processed.
+14:41:39.947 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 112001 out of 115299 origins processed.
+14:41:51.109 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 113001 out of 115299 origins processed.
+14:42:04.144 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 114001 out of 115299 origins processed.
+14:42:19.103 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 115001 out of 115299 origins processed.
+14:42:28.534 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 115299 out of 115299 origins processed.
+14:42:28.534 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:28.587 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:32.237 [INFO ] org.ipea.r5r.Network.NetworkChecker - Reading transport network...
+14:42:32.239 [INFO ] org.ipea.r5r.Network.NetworkChecker - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:32.239 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Reading transport network...
+14:42:32.239 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:32.441 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Done reading.
+14:42:32.441 [INFO ] com.conveyal.r5.streets.StreetLayer - Building edge lists from edges...
+14:42:32.463 [INFO ] com.conveyal.r5.streets.StreetLayer - Done building edge lists.
+14:42:32.463 [INFO ] com.conveyal.r5.streets.StreetLayer - Indexing streets...
+14:42:32.668 [INFO ] com.conveyal.r5.streets.StreetLayer - Done indexing streets.
+14:42:32.669 [INFO ] com.conveyal.r5.transit.TransitLayer - Rebuilding transient indices.
+14:42:32.670 [INFO ] com.conveyal.r5.transit.TransitLayer - Done rebuilding transient indices.
+14:42:33.587 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 10 origins processed.
+14:42:33.644 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 10 out of 10 origins processed.
+14:42:33.645 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:33.645 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:34.410 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 10 origins processed.
+14:42:34.467 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 10 out of 10 origins processed.
+14:42:34.467 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:34.468 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:38.055 [INFO ] org.ipea.r5r.Network.NetworkChecker - Reading transport network...
+14:42:38.056 [INFO ] org.ipea.r5r.Network.NetworkChecker - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:38.056 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Reading transport network...
+14:42:38.057 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:38.243 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Done reading.
+14:42:38.244 [INFO ] com.conveyal.r5.streets.StreetLayer - Building edge lists from edges...
+14:42:38.265 [INFO ] com.conveyal.r5.streets.StreetLayer - Done building edge lists.
+14:42:38.265 [INFO ] com.conveyal.r5.streets.StreetLayer - Indexing streets...
+14:42:38.470 [INFO ] com.conveyal.r5.streets.StreetLayer - Done indexing streets.
+14:42:38.470 [INFO ] com.conveyal.r5.transit.TransitLayer - Rebuilding transient indices.
+14:42:38.472 [INFO ] com.conveyal.r5.transit.TransitLayer - Done rebuilding transient indices.
+14:42:39.851 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 22 origins processed.
+14:42:39.986 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 22 out of 22 origins processed.
+14:42:39.987 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:39.988 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:41.285 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 22 origins processed.
+14:42:41.404 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 22 out of 22 origins processed.
+14:42:41.404 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:41.404 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:44.375 [INFO ] org.ipea.r5r.Network.NetworkChecker - Reading transport network...
+14:42:44.376 [INFO ] org.ipea.r5r.Network.NetworkChecker - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:44.376 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Reading transport network...
+14:42:44.376 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:44.576 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Done reading.
+14:42:44.576 [INFO ] com.conveyal.r5.streets.StreetLayer - Building edge lists from edges...
+14:42:44.599 [INFO ] com.conveyal.r5.streets.StreetLayer - Done building edge lists.
+14:42:44.599 [INFO ] com.conveyal.r5.streets.StreetLayer - Indexing streets...
+14:42:44.827 [INFO ] com.conveyal.r5.streets.StreetLayer - Done indexing streets.
+14:42:44.827 [INFO ] com.conveyal.r5.transit.TransitLayer - Rebuilding transient indices.
+14:42:44.829 [INFO ] com.conveyal.r5.transit.TransitLayer - Done rebuilding transient indices.
+14:42:45.598 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 12 origins processed.
+14:42:45.679 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 12 out of 12 origins processed.
+14:42:45.679 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:45.679 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:46.475 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 12 origins processed.
+14:42:46.556 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 12 out of 12 origins processed.
+14:42:46.557 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:46.557 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:50.293 [INFO ] org.ipea.r5r.Network.NetworkChecker - Reading transport network...
+14:42:50.294 [INFO ] org.ipea.r5r.Network.NetworkChecker - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:50.294 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Reading transport network...
+14:42:50.294 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:50.494 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Done reading.
+14:42:50.495 [INFO ] com.conveyal.r5.streets.StreetLayer - Building edge lists from edges...
+14:42:50.516 [INFO ] com.conveyal.r5.streets.StreetLayer - Done building edge lists.
+14:42:50.516 [INFO ] com.conveyal.r5.streets.StreetLayer - Indexing streets...
+14:42:50.718 [INFO ] com.conveyal.r5.streets.StreetLayer - Done indexing streets.
+14:42:50.718 [INFO ] com.conveyal.r5.transit.TransitLayer - Rebuilding transient indices.
+14:42:50.719 [INFO ] com.conveyal.r5.transit.TransitLayer - Done rebuilding transient indices.
+14:42:51.522 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 10 origins processed.
+14:42:51.576 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 10 out of 10 origins processed.
+14:42:51.576 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:51.577 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:52.336 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 10 origins processed.
+14:42:52.392 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 10 out of 10 origins processed.
+14:42:52.392 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:52.393 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:55.459 [INFO ] org.ipea.r5r.Network.NetworkChecker - Reading transport network...
+14:42:55.459 [INFO ] org.ipea.r5r.Network.NetworkChecker - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:55.460 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Reading transport network...
+14:42:55.460 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Loading network from file format version nv4, written by R5 commit 996dd9483bedb1e436570c6dd93eb82aef0b65fc
+14:42:55.625 [INFO ] com.conveyal.r5.kryo.KryoNetworkSerializer - Done reading.
+14:42:55.625 [INFO ] com.conveyal.r5.streets.StreetLayer - Building edge lists from edges...
+14:42:55.654 [INFO ] com.conveyal.r5.streets.StreetLayer - Done building edge lists.
+14:42:55.654 [INFO ] com.conveyal.r5.streets.StreetLayer - Indexing streets...
+14:42:55.889 [INFO ] com.conveyal.r5.streets.StreetLayer - Done indexing streets.
+14:42:55.889 [INFO ] com.conveyal.r5.transit.TransitLayer - Rebuilding transient indices.
+14:42:55.890 [INFO ] com.conveyal.r5.transit.TransitLayer - Done rebuilding transient indices.
+14:42:56.726 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 16 origins processed.
+14:42:56.818 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 16 out of 16 origins processed.
+14:42:56.819 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:56.819 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:42:58.035 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 16 origins processed.
+14:42:58.121 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 16 out of 16 origins processed.
+14:42:58.121 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:42:58.121 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+14:43:35.090 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) in cache...
+14:43:35.091 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) because it was not found in cache.
+14:43:35.091 [INFO ] com.conveyal.r5.analyst.LinkageCache - Basing linkage for (StreetLayer(scenario null), WALK) on the linkage for (StreetLayer(base), WALK).
+14:43:35.091 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(base), WALK) in cache...
+14:43:35.091 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(base), WALK) because it was not found in cache.
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 1 of 1 PointSet points to streets for mode WALK.
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       0 of 1 point linkages were copied directly from a source linkage;
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 1 linkages were refreshed, of which 0 changed;
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking a subset of points and copying other linkages from an existing base linkage.
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet - The base linkage is for street mode WALK
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 0 of 1 PointSet points to streets for mode WALK.
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       1 of 1 point linkages were copied directly from a source linkage;
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 0 linkages were refreshed, of which 0 changed;
+14:43:35.091 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+14:43:35.091 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+14:43:35.091 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+14:43:35.091 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+14:43:35.091 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+14:43:35.103 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) in cache...
+14:43:35.104 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+14:43:35.104 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) in cache...
+14:43:35.104 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+14:43:35.109 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) in cache...
+14:43:35.109 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+14:43:35.109 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) in cache...
+14:43:35.109 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+14:43:35.118 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.014410093s
+14:43:35.118 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) in cache...
+14:43:35.119 [INFO ] com.conveyal.r5.streets.EgressCostTable - Creating EgressCostTables from each transit stop to PointSet points for mode WALK.
+14:43:35.119 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.01432887s
+14:43:35.119 [INFO ] com.conveyal.r5.streets.EgressCostTable - Computed new stop-to-point tables from 1k of 3k transit stops for mode WALK.
+14:43:35.119 [INFO ] com.conveyal.r5.streets.EgressCostTable - Computed new stop-to-point tables from 2k of 3k transit stops for mode WALK.
+14:43:35.119 [INFO ] com.conveyal.r5.streets.EgressCostTable - Computed new stop-to-point tables from 3k of 3k transit stops for mode WALK.
+14:43:35.120 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) in cache...
+14:43:35.120 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Computed new stop-to-point tables from 3k of 3k transit stops for mode WALK.
+14:43:35.120 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Copied unchanged stop-to-point tables from 0 of 3k transit stops for mode WALK.
+14:43:35.120 [INFO ] com.conveyal.r5.streets.EgressCostTable - Creating EgressCostTables from each transit stop to PointSet points for mode WALK.
+14:43:35.120 [INFO ] com.conveyal.r5.streets.EgressCostTable - Selectively computing tables for only those stops that might be affected by the scenario.
+14:43:35.121 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Computed new stop-to-point tables from 0 of 3k transit stops for mode WALK.
+14:43:35.121 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Copied unchanged stop-to-point tables from 3k of 3k transit stops for mode WALK.
+14:43:35.121 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 0.002945126s
+14:43:35.121 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 0.00198012s
+14:43:35.121 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 4 origins processed.
+14:43:35.124 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.01517811s
+14:43:35.124 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.015461806s
+14:43:35.125 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) in cache...
+14:43:35.125 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 6.66518E-4s
+14:43:35.125 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(scenario null), WALK) in cache...
+14:43:35.125 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 6.82935E-4s
+14:43:35.125 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 4 out of 4 origins processed.
+14:43:35.125 [INFO ] org.ipea.r5r.Process.R5Process - .. DONE!
+14:43:35.125 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+14:43:35.125 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+15:18:12.470 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@4268aafa, StreetLayer(scenario null), WALK) in cache...
+15:18:12.471 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@4268aafa, StreetLayer(scenario null), WALK) because it was not found in cache.
+15:18:12.472 [INFO ] com.conveyal.r5.analyst.LinkageCache - Basing linkage for (StreetLayer(scenario null), WALK) on the linkage for (StreetLayer(base), WALK).
+15:18:12.472 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@4268aafa, StreetLayer(base), WALK) in cache...
+15:18:12.472 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@4268aafa, StreetLayer(base), WALK) because it was not found in cache.
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 4 of 4 PointSet points to streets for mode WALK.
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       0 of 4 point linkages were copied directly from a source linkage;
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 4 linkages were refreshed, of which 0 changed;
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking a subset of points and copying other linkages from an existing base linkage.
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet - The base linkage is for street mode WALK
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 0 of 4 PointSet points to streets for mode WALK.
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       4 of 4 point linkages were copied directly from a source linkage;
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 0 linkages were refreshed, of which 0 changed;
+15:18:12.472 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:18:12.472 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:18:12.495 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@4268aafa, StreetLayer(scenario null), WALK) in cache...
+15:18:12.495 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Skipping transit search. No transit stops were reached or no transit modes were selected.
+15:18:12.495 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 1 origins processed.
+15:18:12.495 [INFO ] org.ipea.r5r.Process.R5Process - .. DONE!
+15:18:12.496 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+15:18:12.496 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+15:18:21.932 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@31928ecf, StreetLayer(scenario null), WALK) in cache...
+15:18:21.932 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@31928ecf, StreetLayer(scenario null), WALK) because it was not found in cache.
+15:18:21.932 [INFO ] com.conveyal.r5.analyst.LinkageCache - Basing linkage for (StreetLayer(scenario null), WALK) on the linkage for (StreetLayer(base), WALK).
+15:18:21.932 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@31928ecf, StreetLayer(base), WALK) in cache...
+15:18:21.932 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@31928ecf, StreetLayer(base), WALK) because it was not found in cache.
+15:18:21.932 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:18:21.932 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 4 of 4 PointSet points to streets for mode WALK.
+15:18:21.932 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       0 of 4 point linkages were copied directly from a source linkage;
+15:18:21.932 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 4 linkages were refreshed, of which 0 changed;
+15:18:21.932 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:18:21.933 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:18:21.933 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking a subset of points and copying other linkages from an existing base linkage.
+15:18:21.933 [INFO ] com.conveyal.r5.streets.LinkedPointSet - The base linkage is for street mode WALK
+15:18:21.933 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 0 of 4 PointSet points to streets for mode WALK.
+15:18:21.933 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       4 of 4 point linkages were copied directly from a source linkage;
+15:18:21.933 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 0 linkages were refreshed, of which 0 changed;
+15:18:21.933 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:18:21.933 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:18:21.952 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@31928ecf, StreetLayer(scenario null), WALK) in cache...
+15:18:21.952 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Skipping transit search. No transit stops were reached or no transit modes were selected.
+15:18:21.952 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 1 origins processed.
+15:18:21.952 [INFO ] org.ipea.r5r.Process.R5Process - .. DONE!
+15:18:21.952 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+15:18:21.952 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+15:18:45.190 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2371ea56, StreetLayer(scenario null), WALK) in cache...
+15:18:45.190 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2371ea56, StreetLayer(scenario null), WALK) because it was not found in cache.
+15:18:45.190 [INFO ] com.conveyal.r5.analyst.LinkageCache - Basing linkage for (StreetLayer(scenario null), WALK) on the linkage for (StreetLayer(base), WALK).
+15:18:45.190 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2371ea56, StreetLayer(base), WALK) in cache...
+15:18:45.190 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2371ea56, StreetLayer(base), WALK) because it was not found in cache.
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 4 of 4 PointSet points to streets for mode WALK.
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       0 of 4 point linkages were copied directly from a source linkage;
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 4 linkages were refreshed, of which 0 changed;
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking a subset of points and copying other linkages from an existing base linkage.
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet - The base linkage is for street mode WALK
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 0 of 4 PointSet points to streets for mode WALK.
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       4 of 4 point linkages were copied directly from a source linkage;
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 0 linkages were refreshed, of which 0 changed;
+15:18:45.190 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:18:45.190 [WARN ] com.conveyal.r5.analyst.LinkageCache - LINKAGE CACHE EVICTION. key: (com.conveyal.r5.analyst.FreeFormPointSet@155598d1, StreetLayer(base), WALK), cause: SIZE
+15:18:45.191 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:18:45.209 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2371ea56, StreetLayer(scenario null), WALK) in cache...
+15:18:45.210 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Skipping transit search. No transit stops were reached or no transit modes were selected.
+15:18:45.210 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 1 origins processed.
+15:18:45.210 [INFO ] org.ipea.r5r.Process.R5Process - .. DONE!
+15:18:45.210 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+15:18:45.210 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+15:19:39.884 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) in cache...
+15:19:39.884 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) because it was not found in cache.
+15:19:39.884 [INFO ] com.conveyal.r5.analyst.LinkageCache - Basing linkage for (StreetLayer(scenario null), WALK) on the linkage for (StreetLayer(base), WALK).
+15:19:39.884 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(base), WALK) in cache...
+15:19:39.884 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(base), WALK) because it was not found in cache.
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 1 of 1 PointSet points to streets for mode WALK.
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       0 of 1 point linkages were copied directly from a source linkage;
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 1 linkages were refreshed, of which 0 changed;
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking a subset of points and copying other linkages from an existing base linkage.
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet - The base linkage is for street mode WALK
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 0 of 1 PointSet points to streets for mode WALK.
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       1 of 1 point linkages were copied directly from a source linkage;
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 0 linkages were refreshed, of which 0 changed;
+15:19:39.884 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:19:39.885 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:19:39.885 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:19:39.885 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:19:39.885 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:19:39.898 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) in cache...
+15:19:39.898 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) in cache...
+15:19:39.898 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+15:19:39.899 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+15:19:39.902 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) in cache...
+15:19:39.902 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+15:19:39.902 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) in cache...
+15:19:39.902 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+15:19:39.912 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.013778837s
+15:19:39.912 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) in cache...
+15:19:39.912 [INFO ] com.conveyal.r5.streets.EgressCostTable - Creating EgressCostTables from each transit stop to PointSet points for mode WALK.
+15:19:39.913 [INFO ] com.conveyal.r5.streets.EgressCostTable - Computed new stop-to-point tables from 1k of 3k transit stops for mode WALK.
+15:19:39.913 [INFO ] com.conveyal.r5.streets.EgressCostTable - Computed new stop-to-point tables from 2k of 3k transit stops for mode WALK.
+15:19:39.913 [INFO ] com.conveyal.r5.streets.EgressCostTable - Computed new stop-to-point tables from 3k of 3k transit stops for mode WALK.
+15:19:39.913 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.015244886s
+15:19:39.914 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Computed new stop-to-point tables from 3k of 3k transit stops for mode WALK.
+15:19:39.914 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Copied unchanged stop-to-point tables from 0 of 3k transit stops for mode WALK.
+15:19:39.914 [INFO ] com.conveyal.r5.streets.EgressCostTable - Creating EgressCostTables from each transit stop to PointSet points for mode WALK.
+15:19:39.914 [INFO ] com.conveyal.r5.streets.EgressCostTable - Selectively computing tables for only those stops that might be affected by the scenario.
+15:19:39.914 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) in cache...
+15:19:39.915 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Computed new stop-to-point tables from 0 of 3k transit stops for mode WALK.
+15:19:39.915 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Copied unchanged stop-to-point tables from 3k of 3k transit stops for mode WALK.
+15:19:39.915 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 0.002935894s
+15:19:39.915 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 0.001182876s
+15:19:39.915 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 4 origins processed.
+15:19:39.917 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.015314096s
+15:19:39.918 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.015670679s
+15:19:39.918 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) in cache...
+15:19:39.918 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 6.86756E-4s
+15:19:39.918 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@2c570d07, StreetLayer(scenario null), WALK) in cache...
+15:19:39.918 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 6.80481E-4s
+15:19:39.918 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 4 out of 4 origins processed.
+15:19:39.919 [INFO ] org.ipea.r5r.Process.R5Process - .. DONE!
+15:19:39.919 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+15:19:39.919 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
+15:23:35.071 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) in cache...
+15:23:35.071 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) because it was not found in cache.
+15:23:35.071 [INFO ] com.conveyal.r5.analyst.LinkageCache - Basing linkage for (StreetLayer(scenario null), WALK) on the linkage for (StreetLayer(base), WALK).
+15:23:35.071 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(base), WALK) in cache...
+15:23:35.071 [INFO ] com.conveyal.r5.analyst.LinkageCache - Building Linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(base), WALK) because it was not found in cache.
+15:23:35.071 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 1 of 1 PointSet points to streets for mode WALK.
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       0 of 1 point linkages were copied directly from a source linkage;
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 1 linkages were refreshed, of which 0 changed;
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking pointset to street network for mode WALK...
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Linking a subset of points and copying other linkages from an existing base linkage.
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet - The base linkage is for street mode WALK
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet - Done. Linked 0 of 1 PointSet points to streets for mode WALK.
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       1 of 1 point linkages were copied directly from a source linkage;
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       the remaining 0 linkages were refreshed, of which 0 changed;
+15:23:35.072 [INFO ] com.conveyal.r5.streets.LinkedPointSet -       of which 0 changed to added edges, 0 to baseline edges, and 0 became unlinked.
+15:23:35.072 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:23:35.072 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:23:35.072 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:23:35.072 [INFO ] org.ipea.r5r.R5.R5TravelTimeComputer - Performing street search for mode: WALK
+15:23:35.089 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) in cache...
+15:23:35.089 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) in cache...
+15:23:35.091 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+15:23:35.091 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+15:23:35.095 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) in cache...
+15:23:35.095 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+15:23:35.097 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) in cache...
+15:23:35.097 [INFO ] com.conveyal.r5.profile.FastRaptorWorker - Performing 120 total iterations (1 per minute); boarding MONTE_CARLO; frequencies false
+15:23:35.100 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.010116915s
+15:23:35.101 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.011255447s
+15:23:35.101 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) in cache...
+15:23:35.101 [INFO ] com.conveyal.r5.streets.EgressCostTable - Creating EgressCostTables from each transit stop to PointSet points for mode WALK.
+15:23:35.102 [INFO ] com.conveyal.r5.streets.EgressCostTable - Computed new stop-to-point tables from 1k of 3k transit stops for mode WALK.
+15:23:35.102 [INFO ] com.conveyal.r5.streets.EgressCostTable - Computed new stop-to-point tables from 2k of 3k transit stops for mode WALK.
+15:23:35.102 [INFO ] com.conveyal.r5.streets.EgressCostTable - Computed new stop-to-point tables from 3k of 3k transit stops for mode WALK.
+15:23:35.102 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) in cache...
+15:23:35.103 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Computed new stop-to-point tables from 3k of 3k transit stops for mode WALK.
+15:23:35.103 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Copied unchanged stop-to-point tables from 0 of 3k transit stops for mode WALK.
+15:23:35.103 [INFO ] com.conveyal.r5.streets.EgressCostTable - Creating EgressCostTables from each transit stop to PointSet points for mode WALK.
+15:23:35.103 [INFO ] com.conveyal.r5.streets.EgressCostTable - Selectively computing tables for only those stops that might be affected by the scenario.
+15:23:35.104 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Computed new stop-to-point tables from 0 of 3k transit stops for mode WALK.
+15:23:35.104 [INFO ] com.conveyal.r5.streets.EgressCostTable - Done. Copied unchanged stop-to-point tables from 3k of 3k transit stops for mode WALK.
+15:23:35.104 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 0.004222696s
+15:23:35.104 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 1 out of 4 origins processed.
+15:23:35.104 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 0.003129261s
+15:23:35.105 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.009683946s
+15:23:35.106 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) in cache...
+15:23:35.106 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 7.9411E-4s
+15:23:35.107 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full range-Raptor search: 0.01024885s
+15:23:35.108 [INFO ] com.conveyal.r5.analyst.LinkageCache - Seeking linkage for (com.conveyal.r5.analyst.FreeFormPointSet@67aa35f5, StreetLayer(scenario null), WALK) in cache...
+15:23:35.108 [INFO ] com.conveyal.r5.profile.ExecutionTimer - Full travel time propagation: 0.001059837s
+15:23:35.108 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - 4 out of 4 origins processed.
+15:23:35.108 [INFO ] org.ipea.r5r.Process.R5Process - .. DONE!
+15:23:35.108 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess - Consolidating results...
+15:23:35.108 [INFO ] org.ipea.r5r.Process.R5DataFrameProcess -  DONE!
